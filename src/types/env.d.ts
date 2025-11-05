@@ -1,0 +1,21 @@
+declare module "@env" {
+  export const IS_PRODUCTION: boolean;
+  export const ENV: string;
+  export const BASE_URL: string;
+  export const CLIENT_ID: string;
+  export const DEEP_LINK: string;
+  export const GOOGLE_WEB_CLIENT_ID: string;
+  export const GOOGLE_IOS_CLIENT_ID: string;
+  export const GOOGLE_ANDROID_CLIENT_ID: string;
+  export const MAP_BOX_KEY: string;
+  export const ZOGO_CHAT_APP_ID: string;
+  export const ZOGO_CHAT_SIGIN_APP_ID: string;
+  export const ZOGO_CHAT_SERVER_SECRET_ID: string;
+  export const ZOGO_LIVE_STREAMING_APP_ID: string;
+  export const ZOGO_LIVE_STREAMING_SIGIN_APP_ID: string;
+  export const MY_FATOORAH_API_KEY: string;
+  export const GEOLOCATION_KEY: string;
+  export const MIX_PANEL_APP_TOKEN: string;
+  export const GOOGLE_MAP_API_KEY: string;
+  export const ENCRYPT_DECRYPT_KEY: string;
+}

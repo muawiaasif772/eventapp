@@ -1,0 +1,247 @@
+{
+  "screen1": {
+    "title": "আসন্ন এবং\nআশেপাশের ইভেন্টগুলি অন্বেষণ করুন",
+    "description": "ইভেন্টা আপনার আগ্রহের উপর ভিত্তি করে সেরা ইভেন্টগুলি খুঁজে পেতে সহায়তা করার জন্য এখানে রয়েছে।"
+  },
+  "screen2": {
+    "title": "সহজ পেমেন্ট এবং\nদ্রুত ইভেন্ট টিকেট",
+    "description": "ইভেন্টা আপনার আগ্রহের উপর ভিত্তি করে সেরা ইভেন্টগুলি খুঁজে পেতে সহায়তা করার জন্য এখানে রয়েছে।"
+  },
+  "screen3": {
+    "title": "আপনার প্রিয় ইভেন্ট\nশোতে যান",
+    "description": "ইভেন্টা আপনার আগ্রহের উপর ভিত্তি করে সেরা ইভেন্টগুলি খুঁজে পেতে সহায়তা করার জন্য এখানে রয়েছে।"
+  },
+  "browseEvents": "ইভেন্টগুলি ব্রাউজ করুন",
+  "buttonText": "সাইন আপ",
+  "login": "লগইন করুন",
+  "signup": "সাইন আপ করুন",
+  "signupSubtitle": "অ্যাকাউন্ট তৈরি করুন এবং সমস্ত সেবা উপভোগ করুন",
+  "firstNamePlaceholder": "আপনার নাম লিখুন",
+  "lastNamePlaceholder": "আপনার পদবি লিখুন",
+  "emailPlaceholder": "আপনার ইমেইল লিখুন",
+  "phonePlaceholder": "ফোন নম্বর",
+  "passwordPlaceholder": "আপনার পাসওয়ার্ড লিখুন",
+  "confirmPasswordPlaceholder": "পাসওয়ার্ড নিশ্চিত করুন",
+  "signupButton": "সাইন আপ করুন",
+  "termsPrefix": "আমি গ্রহণ করি",
+  "appName": "<Eventa>",
+  "termsOfService": " সেবার শর্তাবলী",
+  "termsAnd": " এবং",
+  "privacyPolicy": " গোপনীয়তা নীতি",
+  "alreadyHaveAccount": "ইতিমধ্যে অ্যাকাউন্ট আছে?",
+  "signInLink": "সাইন ইন করুন",
+  "continueWith": "অথবা এর সাথে চালিয়ে যান",
+  "firstNameMinError": "নাম কমপক্ষে ২ অক্ষরের হতে হবে",
+  "firstNameMaxError": "নাম ৫০ অক্ষরের কম হতে হবে",
+  "firstNameRequired": "নাম প্রয়োজন",
+  "lastNameMinError": "পদবি কমপক্ষে ২ অক্ষরের হতে হবে",
+  "lastNameMaxError": "পদবি ৫০ অক্ষরের কম হতে হবে",
+  "lastNameRequired": "পদবি প্রয়োজন",
+  "emailInvalidError": "দয়া করে একটি বৈধ ইমেইল লিখুন",
+  "emailRequired": "ইমেইল প্রয়োজন",
+  "phoneRequired": "ফোন নম্বর প্রয়োজন",
+  "phoneInvalidError": "অবৈধ ফোন নম্বর",
+  "passwordMinError": "পাসওয়ার্ড কমপক্ষে ৮ অক্ষরের হতে হবে",
+  "passwordPatternError": "পাসওয়ার্ডে কমপক্ষে একটি বড় হাতের অক্ষর, একটি ছোট হাতের অক্ষর, একটি সংখ্যা এবং একটি বিশেষ চিহ্ন থাকতে হবে",
+  "passwordRequired": "পাসওয়ার্ড প্রয়োজন",
+  "confirmPasswordMatchError": "পাসওয়ার্ড মিলতে হবে",
+  "confirmPasswordRequired": "পাসওয়ার্ড নিশ্চিত করা প্রয়োজন",
+  "termsRequired": "আপনাকে অবশ্যই নিয়ম ও শর্তাবলী গ্রহণ করতে হবে",
+  "signinSubtitle": "আপনার অ্যাকাউন্টে সাইন ইন করতে প্রমাণপত্র দিন",
+  "emailLabel": "ইমেইল",
+  "phoneLabel": "ফোন",
+  "rememberMe": "আমাকে মনে রাখুন",
+  "forgotPassword": "পাসওয়ার্ড ভুলে গেছেন?",
+  "dontHaveAccount": "আপনার কি অ্যাকাউন্ট নেই?",
+  "resetPassword": "পাসওয়ার্ড রিসেট করুন",
+  "resetPasswordSubtitle": "আপনার পাসওয়ার্ড রিসেট করতে কোন যোগাযোগের তথ্য ব্যবহার করব?",
+  "resetPasswordButton": "পাঠান",
+  "home": {
+    "featuredEvents": "বিশেষ ইভেন্টসমূহ",
+    "ongoingEvents": "চলমান ইভেন্টসমূহ",
+    "upcomingEvents": "আসন্ন ইভেন্টসমূহ",
+    "seeAll": "সবগুলো দেখুন"
+  },
+  "events": "ইভেন্টসমূহ",
+  "ongoing": "চলমান",
+  "upcoming": "আসন্ন",
+  "pastEvents": "অতীতের ইভেন্ট",
+  "findEvents": "ইভেন্ট খুঁজুন",
+  "explore": "অন্বেষণ করুন",
+  "ticket": {
+    "title": "টিকিট",
+    "buttonText": "দেখুন",
+    "transferTicket": "টিকিট স্থানান্তর করুন",
+    "ticketType": "টিকিটের ধরন",
+    "AddCartbtn": "কার্টে যোগ করুন",
+    "transferticketToFriends": "বন্ধুর কাছে স্থানান্তর করুন",
+    "placeholderCity": "শহরের নাম লিখুন",
+    "minimumQuantity": "ন্যূনতম পরিমাণ",
+    "minimumQuantityDescription": "{{title}} টিকিটের ন্যূনতম পরিমাণ {{minLimit}}।",
+    "sections": {
+      "ticketType": "টিকেটের ধরন",
+      "ticketSummary": "টিকেট সারসংক্ষেপ"
+    },
+    "ticketInfo": {
+      "economy": "ইকোনমি",
+      "economyDescription": "ইকোনমি টিকেট সম্পর্কে ছোট বিবরণ",
+      "total": "মোট: ",
+      "tickets": "টিকেট"
+    },
+    "summary": {
+      "discount": "ছাড়",
+      "promoCode": "প্রোমো কোড",
+      "totalPayable": "মোট প্রদেয়"
+    },
+    "promoCode": {
+      "placeholder": "এখানে প্রোমো কোড যোগ করুন"
+    },
+    "button": {
+      "continue": "অব্যাহত রাখুন"
+    }
+  },
+  "cartHeader": "কার্ট",
+  "cartTotal": "মোট: ",
+  "profile": {
+    "title": "প্রোফাইল",
+    "followers": "ফলোয়ার",
+    "following": "ফলোইং",
+    "editProfile": "প্রোফাইল সম্পাদনা",
+    "messageCenter": "বার্তা কেন্দ্র",
+    "notification": "বিজ্ঞপ্তি",
+    "privacyPolicy": "গোপনীয়তার নীতি",
+    "refundPolicy": "ফেরত নীতি",
+    "scanTicket": "টিকেট স্ক্যান",
+    "language": "ভাষা",
+    "signOut": "সাইন আউট",
+    "deleteAccount": "অ্যাকাউন্ট মুছুন",
+    "comingSoon": "শীঘ্রই আসছে",
+    "deleteAccountTitle": "অ্যাকাউন্ট মুছুন",
+    "deleteAccountMessage": "আপনি কি নিশ্চিত যে আপনি আপনার অ্যাকাউন্ট মুছে ফেলতে চান?",
+    "delete": "মুছুন"
+  },
+  "cancel": "বাতিল",
+  "imageLoadError": "ছবি লোড করতে ব্যর্থ হয়েছে",
+  "editProfileSacreen": {
+    "title": "প্রোফাইল সম্পাদনা",
+    "firstName": "নামের প্রথম অংশ",
+    "lastName": "নামের শেষ অংশ",
+    "dateOfBirth": "জন্ম তারিখ",
+    "location": "অবস্থান",
+    "saveChanges": "পরিবর্তন সংরক্ষণ করুন",
+    "camera": "📷 ক্যামেরা",
+    "gallery": "🖼️ গ্যালারি",
+    "firstNamePlaceholder": "নামের প্রথম অংশ",
+    "lastNamePlaceholder": "নামের শেষ অংশ",
+    "locationPlaceholder": "অবস্থান",
+    "firstNameRequired": "নামের প্রথম অংশ প্রয়োজন",
+    "lastNameRequired": "নামের শেষ অংশ প্রয়োজন",
+    "cameraAccessRequired": "ক্যামেরা অ্যাক্সেস প্রয়োজন",
+    "cameraPermissionMessage": "প্রোফাইল ছবি তুলতে এবং আপলোড করতে আমরা আপনার ক্যামেরা ব্যবহার করি। দয়া করে সেটিংসে ক্যামেরা অ্যাক্সেস সক্রিয় করুন।",
+    "openSettings": "সেটিংস খুলুন"
+  },
+  "eventDetails": {
+    "from": "থেকে",
+    "to": "পর্যন্ত",
+    "peopleJoined": "জন যোগদান করেছেন",
+    "description": "বিবরণ",
+    "readMore": "আরো পড়ুন",
+    "readLess": "কম পড়ুন",
+    "location": "স্থান",
+    "viewMap": "মানচিত্র দেখুন",
+    "eventOrganizer": "ইভেন্ট আয়োজক",
+    "buyTicket": "টিকিট কিনুন",
+    "currency": "টাকা",
+    "time": "৫:৩০ PM"
+  },
+  "instruction": {
+    "title": "নির্দেশনা",
+    "heading": "নিরাপদ থাকুন, সুস্থ থাকুন",
+    "declarationTitle": "কোভিড - ১৯ স্ব-স্বাস্থ্য ঘোষণা",
+    "description": "আপনার বন্ধু এবং পরিবারের সাথে আপনার প্রিয় খাবার উপভোগ করুন এবং একটি চমৎকার সময় কাটান। স্থানীয় ফুড ট্রাক থেকে সুস্বাদু খাবার উপভোগ করুন এবং আপনার হাত স্যানিটাইজ করতে ভুলবেন না।",
+    "bullets": {
+      "travel": "আমি গত ১৪ দিনে আন্তর্জাতিক ভ্রমণ করিনি।",
+      "vaccinated1": "আমি কোভিড - ১৯ টিকা নিয়েছি",
+      "vaccinated2": "আমি কোভিড - ১৯ টিকা নিয়েছি"
+    },
+    "checkboxText": "আমি নিশ্চিত করছি যে আমি সুস্থ আছি",
+    "continueButton": "এগিয়ে চলুন"
+  },
+  "languageSelect": "ভাষা নির্বাচন করুন",
+  "mapEvent": {
+    "searchPlaceholder": "ইভেন্ট খুঁজুন",
+    "peopleJoined": "জন যোগদান করেছেন",
+    "joinNow": "এখন যোগদান করুন",
+    "locationPermission": {
+      "title": "অবস্থান অনুমতি",
+      "message": "আশেপাশের ইভেন্টগুলি দেখানোর জন্য এই অ্যাপটির আপনার অবস্থানের অ্যাক্সেস প্রয়োজন।",
+      "buttonNeutral": "পরে জিজ্ঞাসা করুন"
+    },
+    "markers": {
+      "ticket": "টিকিট"
+    },
+    "errors": {
+      "locationError": "আপনার বর্তমান অবস্থান পেতে অক্ষম",
+      "permissionDenied": "অবস্থান অনুমতি অস্বীকৃত"
+    }
+  },
+  "buttonPositive": "ঠিক আছে",
+  "passwordProtected": "পাসওয়ার্ড সুরক্ষিত",
+  "checkOutbtn": "চেকআউট",
+  "verification": {
+    "title": "যাচাইকরণ",
+    "description": "একটি প্রমাণীকরণ কোড পাঠানো হয়েছে",
+    "verify_button": "যাচাই করুন",
+    "resend_code": "কোড পুনরায় পাঠান",
+    "code_sent_resend_in": "কোড পাঠানো হয়েছে। পুনরায় কোড পাঠান",
+    "success_title": "সফল",
+    "signup_success_message": "সাইন আপ সফল! আপনি এখন আপনার অ্যাকাউন্টে লগ ইন করতে পারেন।",
+    "otp_verify_success_message": "OTP যাচাইকরণ সফল!"
+  },
+  "payment": {
+    "title": "পেমেন্ট",
+    "payment_method": "পেমেন্ট পদ্ধতি",
+    "add_new_card": "নতুন কার্ড যোগ করুন",
+    "headerTitle": "পেমেন্টের সাথে এগিয়ে চলুন: ইভেন্টা",
+    "success": {
+      "title": "পেমেন্ট সফল",
+      "description": "আপনার পেমেন্ট সফলভাবে সম্পন্ন হয়েছে।"
+    },
+    "failed": {
+      "title": "পেমেন্ট ব্যর্থ",
+      "description": "আপনার পেমেন্ট প্রক্রিয়াকরণে সমস্যা হয়েছে।"
+    },
+    "cancelled": {
+      "title": "পেমেন্ট বাতিল",
+      "description": "আপনি পেমেন্ট বাতিল করেছেন।"
+    }
+  },
+  "isProtected": "পাসওয়ার্ড সুরক্ষিত",
+  "noDataFound": "কোন তথ্য পাওয়া যায়নি",
+  "isExpire": "মেয়াদ শেষ",
+  "location": {
+    "title": "অবস্থান পরিষেবা",
+    "description": "আপনার চারপাশের ইভেন্টগুলি অন্বেষণ করতে অনুগ্রহ করে আপনার বর্তমান অবস্থান দিন",
+    "on": "চালু করুন",
+    "noThanks": "না ধন্যবাদ"
+  },
+  "modal": {
+    "titele": "পাসওয়ার্ড-সুরক্ষিত ইভেন্ট",
+    "subtitle": "এই ইভেন্টটি একটি পাসওয়ার্ড দ্বারা সুরক্ষিত। বিস্তারিত দেখতে অনুগ্রহ করে পাসওয়ার্ড দিন।",
+    "submit": "জমা দিন",
+    "cancel": "বাতিল করুন"
+  },
+  "btnApply": "আবেদন করুন",
+  "cityPlaceHoldr": "শহরে প্রবেশ করুন",
+  "CridentialPassword": "আপনার পরিচয় যাচাই করা হয়েছে আপনার নতুন পাসওয়ার্ড সেট করুন",
+  "updatePassword": "আমাদের পাসওয়ার্ড আপডেট করা হয়েছে।",
+  "ticketGranted": "টিকিট দেওয়া হয়েছে",
+  "paymentCancelled": "পেমেন্ট বাতিল হয়েছে",
+  "paymentCancelledMessage": "পেমেন্ট বাতিল করা হয়েছে।.",
+  "tryAgain": "আবার চেষ্টা করুন",
+  "paymentFaild": "অর্থপ্রদান ব্যর্থ হয়েছে৷",
+  "paymentFaildMessage": "পেমেন্ট ব্যর্থ হয়েছে।.",
+  "paymentSuccess": "পেমেন্ট সফল",
+  "paymentSuccessMessage": "পেমেন্ট সফল হয়েছে।",
+  "viewTicket": "টিকিট দেখুন"
+}

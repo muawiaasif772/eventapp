@@ -1,0 +1,246 @@
+{
+  "screen1": {
+    "title": "Explore Upcoming &\nNearby Events",
+    "description": "Eventa is here to help you find the best events based on your interests."
+  },
+  "screen2": {
+    "title": "Easy Payment &\nFast Event Ticket",
+    "description": "Eventa is here to help you find the best events based on your interests."
+  },
+  "screen3": {
+    "title": "Let's go to Your\nFavourite Event Show",
+    "description": "Eventa is here to help you find the best events based on your interests."
+  },
+  "browseEvents": "Browse Events",
+  "buttonText": "Next",
+  "login": "Login",
+  "signup": "Sign Up",
+  "signupSubtitle": "Create an account and enjoy all the services",
+  "firstNamePlaceholder": "Enter your first name",
+  "lastNamePlaceholder": "Enter your last name",
+  "emailPlaceholder": "Type your email",
+  "phonePlaceholder": "Phone number",
+  "passwordPlaceholder": "Type your password",
+  "confirmPasswordPlaceholder": "Confirm your password",
+  "signupButton": "Sign Up",
+  "termsPrefix": "I accept the",
+  "appName": "<Eventa>",
+  "termsOfService": "Terms of Service",
+  "termsAnd": " and ",
+  "privacyPolicy": "Privacy Policy",
+  "alreadyHaveAccount": "Already have an account?",
+  "signInLink": "Sign In",
+  "continueWith": "Or continue with",
+  "firstNameMinError": "First name must be at least 2 characters",
+  "firstNameMaxError": "First name must be less than 50 characters",
+  "firstNameRequired": "First name is required",
+  "lastNameMinError": "Last name must be at least 2 characters",
+  "lastNameMaxError": "Last name must be less than 50 characters",
+  "lastNameRequired": "Last name is required",
+  "emailInvalidError": "Please enter a valid email",
+  "emailRequired": "Email is required",
+  "phoneRequired": "Phone number is required",
+  "phoneInvalidError": "Invalid phone number",
+  "passwordMinError": "Password must be at least 8 characters",
+  "passwordPatternError": "Password must contain at least one uppercase, one lowercase, one number, and one special character",
+  "passwordRequired": "Password is required",
+  "confirmPasswordMatchError": "Passwords must match",
+  "confirmPasswordRequired": "Confirm password is required",
+  "termsRequired": "You must accept the terms and conditions",
+  "signinSubtitle": " Give credential to sign in your account",
+  "emailLabel": "Email",
+  "phoneLabel": "Phone",
+  "rememberMe": "Remember Me",
+  "forgotPassword": "Forgot Password?",
+  "dontHaveAccount": "Don't have an account?",
+  "resetPassword": "Reset Password",
+  "resetPasswordSubtitle": "  Select which contact detail should we use to reset your password?",
+  "resetPasswordButton": "Send",
+  "home": {
+    "featuredEvents": "Featured Events",
+    "ongoingEvents": "Ongoing Events",
+    "upcomingEvents": "Upcoming Events",
+    "seeAll": "See All"
+  },
+  "events": "Events",
+  "ongoing": "Ongoing",
+  "upcoming": "Upcoming",
+  "pastEvents": "Past Events",
+  "findEvents": "Find events",
+  "explore": "Explore",
+  "ticket": {
+    "title": " Ticket",
+    "buttonText": "View",
+    "transferTicket": "Transfer Ticket",
+    "transferticketToFriends": "Transfer to a friend",
+    "placeholderCity": "Enter city",
+    "ticketType": "Ticket Type",
+    "AddCartbtn": "Add to Cart",
+    "minimumQuantity": "Minimum quantity",
+    "minimumQuantityDescription": "{{title}} ticket minimum quantity is {{minLimit}}",
+    "sections": {
+      "ticketType": "Ticket Type",
+      "ticketSummary": "Ticket Summary"
+    },
+    "ticketInfo": {
+      "economy": "Economy",
+      "economyDescription": "Small details about the economy ticket",
+      "total": "Total: ",
+      "tickets": "Tickets"
+    },
+    "summary": {
+      "discount": "Discount",
+      "promoCode": "Promo Code",
+      "totalPayable": "Total Payable"
+    },
+    "promoCode": {
+      "placeholder": "Add Promo Code Here"
+    },
+    "button": {
+      "continue": "Continue"
+    }
+  },
+  "cartHeader": "Cart",
+  "cartTotal": "Total: ",
+  "profile": {
+    "title": "Profile",
+    "followers": "Followers",
+    "following": "Following",
+    "editProfile": "Edit Profile",
+    "messageCenter": "Message Center",
+    "notification": "Notification",
+    "privacyPolicy": "Privacy Policy",
+    "refundPolicy": "Refund Policy",
+    "scanTicket": "Scan Ticket",
+    "language": "Language",
+    "signOut": "Sign Out",
+    "deleteAccount": "Delete Account",
+    "comingSoon": "Coming Soon",
+    "deleteAccountTitle": "Delete Account",
+    "deleteAccountMessage": "Are you sure you want to delete your account?",
+    "delete": "Delete"
+  },
+  "cancel": "Cancel",
+  "imageLoadError": "Image failed to load",
+  "editProfileSacreen": {
+    "title": "Edit Profile",
+    "firstName": "First name",
+    "lastName": "Last name",
+    "dateOfBirth": "Date of Birth",
+    "location": "Location",
+    "saveChanges": "Save Changes",
+    "camera": "📷 Camera",
+    "gallery": "🖼️ Gallery",
+    "firstNamePlaceholder": "First name",
+    "lastNamePlaceholder": "Last name",
+    "locationPlaceholder": "Location",
+    "firstNameRequired": "First name is required",
+    "lastNameRequired": "Last name is required",
+    "cameraAccessRequired": "Camera Access Required",
+    "cameraPermissionMessage": "We use your camera so you can take and upload profile pictures. Please enable camera access in Settings.",
+    "openSettings": "Open Settings"
+  },
+  "eventDetails": {
+    "from": "From",
+    "to": "To",
+    "peopleJoined": "People are Joined",
+    "description": "Description",
+    "readMore": "Read More",
+    "readLess": "Read Less",
+    "location": "Location",
+    "viewMap": "View Map",
+    "eventOrganizer": "Event Organizer",
+    "buyTicket": "Buy Ticket",
+    "currency": "USD",
+    "time": "5:30 PM"
+  },
+  "instruction": {
+    "title": "Instruction",
+    "heading": "Stay Safe, Be Safe",
+    "declarationTitle": "Covid - 19 Self Health Declaration",
+    "description": "Enjoy your favorite dishes with your friends and family, and have a wonderful time. Savor delicious food from a local food truck, and remember to sanitize your hands.",
+    "bullets": {
+      "travel": "I have not traveled internationally in the last 14 days.",
+      "vaccinated1": "I am covid - 19 vaccinated",
+      "vaccinated2": "I am covid - 19 vaccinated"
+    },
+    "checkboxText": "I confirm that I am healthy",
+    "continueButton": "Continue"
+  },
+  "languageSelect": "Select Language",
+  "mapEvent": {
+    "peopleJoined": "People Joined",
+    "joinNow": "Join Now",
+    "locationPermission": {
+      "title": "Location Permission",
+      "message": "This app needs access to your location to show nearby events.",
+      "buttonNeutral": "Ask Me Later"
+    },
+    "markers": {
+      "ticket": "Ticket"
+    },
+    "errors": {
+      "locationError": "Unable to get your current location",
+      "permissionDenied": "Location permission denied"
+    }
+  },
+  "buttonPositive": "OK",
+  "passwordProtected": "Password Protected",
+  "checkOutbtn": "Checkout",
+  "verification": {
+    "title": "Verification",
+    "description": "An authentication code has been sent to",
+    "verify_button": "Verify",
+    "resend_code": "Resend Code",
+    "code_sent_resend_in": "Code Sent. Resend Code in",
+    "success_title": "Success",
+    "signup_success_message": "Signup successful! You can now log in to your account.",
+    "otp_verify_success_message": "OTP verify successful!"
+  },
+  "payment": {
+    "title": "Payment",
+    "payment_method": "Payment Method",
+    "add_new_card": "Add New Card",
+    "headerTitle": "Proceed with Payment: Eventa",
+    "success": {
+      "title": "Payment Successful",
+      "description": "Your payment was completed successfully."
+    },
+    "failed": {
+      "title": "Payment Failed",
+      "description": "There was an issue processing your payment."
+    },
+    "cancelled": {
+      "title": "Payment Cancelled",
+      "description": "You have cancelled the payment."
+    }
+  },
+  "isProtected": "Password Protected",
+  "noDataFound": "No Data Found",
+  "isExpire": "Expired",
+  "location": {
+    "title": "Location Services",
+    "description": " Please get your current location to start exploring events around you",
+    "on": "Turn On",
+    "noThanks": "No Thanks"
+  },
+  "modal": {
+    "titele": "Password Protected Event",
+    "subtitle": "This event is password protected. Please enter the password to view the details.",
+    "submit": "Submit",
+    "cancel": "Cancel"
+  },
+  "btnApply": "Apply",
+  "cityPlaceHoldr": "Enter a city",
+  "CridentialPassword": "Your identity has been verified Set your new password",
+  "updatePassword": "our password has been updated",
+  "ticketGranted": "Ticket Granted",
+  "paymentCancelled": "Payment Cancelled",
+  "paymentCancelledMessage": "The payment has been cancelled.",
+  "tryAgain": "Try Again",
+  "paymentFaild": "Payment Failed",
+  "paymentFaildMessage": "The payment has been Failed.",
+  "paymentSuccess": "Payment Success",
+  "paymentSuccessMessage": "The payment has been successful.",
+  "viewTicket": "View Ticket"
+}

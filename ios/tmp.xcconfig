@@ -1,0 +1,7 @@
+IS_LIVE=true
+BASE_URL=https:/$()/uat.api.eventa.live
+ASSET_LINK=https:/$()/link.storjshare.io/raw/jw2ydrl6k3ff65py2xpvvgm3qseq/
+GOOGLE_WEB_CLIENT_ID=611509160353-5r33fm49jk1elqneja81e089hnqvtmi7.apps.googleusercontent.com
+GOOGLE_IOS_CLIENT_ID=611509160353-a6l8s2779pcjtrqrukvhsh79rrf2n0ni.apps.googleusercontent.com
+GEOLOCATION_KEY=AIzaSyDKJDLKAS
+TOM_TOM_MAPS_KEY=F6GQeDZSgdtEaCOyCXkK2YG8e1eS2ZDd

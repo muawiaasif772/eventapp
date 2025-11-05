@@ -1,0 +1,11 @@
+<svg width="42" height="42" viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="42" height="42" rx="8" fill="url(#paint0_linear_14_201)" fill-opacity="0.15"/>
+<rect x="0.5" y="0.5" width="41" height="41" rx="7.5" stroke="#FFBF00" stroke-opacity="0.5"/>
+<path d="M29.7324 17.1902C28.6085 12.2322 24.2947 10 20.5054 10C20.5054 10 20.5054 10 20.4946 10C16.716 10 12.3915 12.2215 11.2676 17.1795C10.0152 22.7171 13.3977 27.4068 16.4591 30.358C17.5938 31.4527 19.0496 32 20.5054 32C21.9611 32 23.4169 31.4527 24.5409 30.358C27.6023 27.4068 30.9848 22.7278 29.7324 17.1902ZM20.5054 22.5668C18.6428 22.5668 17.1335 21.0537 17.1335 19.1863C17.1335 17.319 18.6428 15.8059 20.5054 15.8059C22.3679 15.8059 23.8772 17.319 23.8772 19.1863C23.8772 21.0537 22.3679 22.5668 20.5054 22.5668Z" fill="#FFBF00"/>
+<defs>
+<linearGradient id="paint0_linear_14_201" x1="21" y1="0" x2="21" y2="42" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFBF00" stop-opacity="0.1"/>
+<stop offset="1" stop-color="#FFBF00"/>
+</linearGradient>
+</defs>
+</svg>

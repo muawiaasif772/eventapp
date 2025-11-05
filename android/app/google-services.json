@@ -1,0 +1,90 @@
+{
+  "project_info": {
+    "project_number": "611509160353",
+    "project_id": "eventa-private-ltd",
+    "storage_bucket": "eventa-private-ltd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:611509160353:android:f27e834e1277a6ef4223e0",
+        "android_client_info": {
+          "package_name": "com.eventa"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "611509160353-7t91j5j7o9rqj4a8mgmmun0ielc4gngj.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.eventa",
+            "certificate_hash": "1836a2473bfd382b7cdb4c9f8df62aa699c8dfab"
+          }
+        },
+        {
+          "client_id": "611509160353-5r33fm49jk1elqneja81e089hnqvtmi7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAOI2fEUMgqpB_mADHenRZhwfnJci9WY_U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "611509160353-5r33fm49jk1elqneja81e089hnqvtmi7.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "611509160353-st177td8pltr0hf4unnevjooi5ied5di.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.eventa"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:611509160353:android:c337aa0c532df9924223e0",
+        "android_client_info": {
+          "package_name": "com.eventa.beuman"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "611509160353-5r33fm49jk1elqneja81e089hnqvtmi7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAOI2fEUMgqpB_mADHenRZhwfnJci9WY_U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "611509160353-5r33fm49jk1elqneja81e089hnqvtmi7.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "611509160353-st177td8pltr0hf4unnevjooi5ied5di.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.eventa"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
